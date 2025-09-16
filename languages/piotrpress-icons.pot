@@ -1,0 +1,145 @@
+# Copyright (C) 2025 Piotr Niewiadomski
+# This file is distributed under the GPL v3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Icons 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/piotrpress-icons\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-09-16T14:33:48+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: piotrpress-icons\n"
+
+#. Plugin Name of the plugin
+#: plugin.php
+msgid "Icons"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plugin.php
+msgid "https://github.com/PiotrPress/wordpress-icons"
+msgstr ""
+
+#. Description of the plugin
+#: plugin.php
+msgid "This WordPress plugin adds SVG Icon block and format to Gutenberg editor."
+msgstr ""
+
+#. Author of the plugin
+#: plugin.php
+msgid "Piotr Niewiadomski"
+msgstr ""
+
+#. Author URI of the plugin
+#: plugin.php
+msgid "https://piotr.press"
+msgstr ""
+
+#: source/block.js:65
+msgid "Icon"
+msgstr ""
+
+#: source/block.js:66
+msgid "Select an icon to display."
+msgstr ""
+
+#: source/block.js:69
+msgid "Pick an icon"
+msgstr ""
+
+#: source/block.js:79
+#: source/components/IconEditor.js:35
+msgid "Edit"
+msgstr ""
+
+#: source/components/IconEditor.js:67
+#: source/components/IconSidebar.js:21
+msgid "Width"
+msgstr ""
+
+#: source/components/IconEditor.js:76
+#: source/components/IconSidebar.js:28
+msgid "Height"
+msgstr ""
+
+#: source/components/IconEditor.js:85
+#: source/components/IconSidebar.js:34
+msgid "Alternative text"
+msgstr ""
+
+#: source/components/IconEditor.js:94
+#: source/components/IconSidebar.js:42
+msgid "Describe the purpose of the image."
+msgstr ""
+
+#: source/components/IconEditor.js:97
+#: source/components/IconSidebar.js:45
+msgid "Leave empty if decorative."
+msgstr ""
+
+#: source/components/IconEditor.js:117
+msgid "Apply"
+msgstr ""
+
+#: source/components/IconPicker.js:22
+msgid "Failed to fetch icons."
+msgstr ""
+
+#: source/components/IconPicker.js:31
+msgid "All directories"
+msgstr ""
+
+#: source/components/IconPicker.js:51
+msgid "Icons library"
+msgstr ""
+
+#: source/components/IconPicker.js:68
+msgid "Search"
+msgstr ""
+
+#: source/components/IconPicker.js:74
+msgid "Loading"
+msgstr ""
+
+#: source/components/IconPicker.js:94
+msgid "Failed to fetch icon."
+msgstr ""
+
+#: source/components/IconPicker.js:122
+msgid "No icons found."
+msgstr ""
+
+#: source/components/IconSidebar.js:18
+msgid "Size"
+msgstr ""
+
+#: source/components/IconSidebar.js:50
+msgid "Color"
+msgstr ""
+
+#: source/format.js:12
+#: source/format.js:41
+msgid "Inline icon"
+msgstr ""
+
+#: source/format.js:13
+msgid "photo"
+msgstr ""
+
+#: source/format.js:13
+msgid "media"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Icon"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "Icon block for displaying SVG icons."
+msgstr ""

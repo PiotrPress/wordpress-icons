@@ -1,0 +1,144 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Icons 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/icons\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-08-25T18:05:33+00:00\n"
+"PO-Revision-Date: 2025-09-15 16:05+0200\n"
+"Language: pl\n"
+"X-Generator: Poedit 3.7\n"
+"X-Domain: piotrpress-icons\n"
+
+#. Plugin Name of the plugin
+#: plugin.php
+msgid "Icons"
+msgstr "Ikony"
+
+#. Plugin URI of the plugin
+#: plugin.php
+msgid "https://github.com/PiotrPress/wordpress-icons"
+msgstr "https://github.com/PiotrPress/wordpress-icons"
+
+#. Description of the plugin
+#: plugin.php
+msgid "This WordPress plugin adds SVG Icon block and format to Gutenberg editor."
+msgstr "Ta wtyczka WordPress dodaje blok i format ikon SVG do edytora Gutenberg."
+
+#. Author of the plugin
+#: plugin.php
+msgid "Piotr Niewiadomski"
+msgstr "Piotr Niewiadomski"
+
+#. Author URI of the plugin
+#: plugin.php
+msgid "https://piotr.press"
+msgstr "https://piotr.press"
+
+#: source/block.js:66
+msgid "Select an icon to display."
+msgstr "Wybierz ikonę do wyświetlenia."
+
+#: source/block.js:79
+#: source/components/IconEditor.js:35
+msgid "Edit"
+msgstr "Edytuj"
+
+#: source/components/IconSidebar.js:18
+msgid "Size"
+msgstr "Rozmiar"
+
+#: source/components/IconSidebar.js:50
+msgid "Color"
+msgstr "Kolor"
+
+#: source/components/IconPicker.js:31
+msgid "All directories"
+msgstr "Wszystkie katalogi"
+
+#: source/components/IconPicker.js:51
+msgid "Icons library"
+msgstr "Galeria ikon"
+
+#: source/components/IconPicker.js:68
+msgid "Search"
+msgstr "Szukaj"
+
+#: source/components/IconPicker.js:74
+msgid "Loading"
+msgstr "Ładowanie"
+
+#: source/components/IconPicker.js:122
+msgid "No icons found."
+msgstr "Nie znaleziono ikon."
+
+#: block.json
+msgctxt "block title"
+msgid "Icon"
+msgstr "Ikona"
+
+#: block.json
+msgctxt "block description"
+msgid "Icon block for displaying SVG icons."
+msgstr "Blok ikon wyświetla ikony SVG."
+
+#: source/components/IconEditor.js:85
+#: source/components/IconSidebar.js:34
+msgid "Alternative text"
+msgstr "Tekst alternatywny"
+
+#: source/format.js:12
+#: source/format.js:41
+msgid "Inline icon"
+msgstr "Ikona w treści"
+
+#: source/block.js:65
+msgid "Icon"
+msgstr "Ikona"
+
+#: source/block.js:69
+msgid "Pick an icon"
+msgstr "Wybierz ikonę"
+
+#: source/components/IconEditor.js:67
+#: source/components/IconSidebar.js:21
+msgid "Width"
+msgstr "Szerokość"
+
+#: source/components/IconEditor.js:76
+#: source/components/IconSidebar.js:28
+msgid "Height"
+msgstr "Wysokość"
+
+#: source/components/IconEditor.js:94
+#: source/components/IconSidebar.js:42
+msgid "Describe the purpose of the image."
+msgstr "Opisz cel tego obrazka."
+
+#: source/components/IconEditor.js:97
+#: source/components/IconSidebar.js:45
+msgid "Leave empty if decorative."
+msgstr "Pozostaw puste, jeśli to dekoracja."
+
+#: source/components/IconEditor.js:117
+msgid "Apply"
+msgstr "Zastosuj"
+
+#: source/components/IconPicker.js:22
+msgid "Failed to fetch icons."
+msgstr "Niepowodzenie podczas pobierania ikon."
+
+#: source/components/IconPicker.js:94
+msgid "Failed to fetch icon."
+msgstr "Niepowodzenie podczas pobierania ikony."
+
+#: source/format.js:13
+msgid "photo"
+msgstr "foto"
+
+#: source/format.js:13
+msgid "media"
+msgstr "media"

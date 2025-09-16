@@ -1,0 +1,11 @@
+{
+  "source/block.js": "build/editor.js",
+  "source/editor.js": "build/editor.js",
+  "source/format.js": "build/editor.js",
+  "source/components/IconEditor.js": "build/editor.js",
+  "source/components/IconPicker.js": "build/editor.js",
+  "source/components/IconSidebar.js": "build/editor.js",
+  "source/utilities/api.js": "build/editor.js",
+  "source/utilities/path.js": "build/editor.js",
+  "source/utilities/svg.js": "build/editor.js"
+}
